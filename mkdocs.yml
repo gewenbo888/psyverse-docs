@@ -2,3 +2,4 @@ site_name: Psyverse
 site_description: psyverse.fun 中文宇宙观系列文档节点
 nav:
   - 首页: index.md
+  - 读者视角的版本核对: readback.md
